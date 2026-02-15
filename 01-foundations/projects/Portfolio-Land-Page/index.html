@@ -4,34 +4,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of an aspiring JavaScript developer transitioning from financial services.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:wght@400;500;700&display=swap"
         rel="stylesheet">
-    <title>PortFolio Landing Page</title>
+    <link rel="stylesheet" href="./styles.css">
+
+    <title>Portfolio - JavaScript Developer</title>
 </head>
 
 <body>
     <header>
-        <nav id="nav-links">
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact-me">Contact</a>
+        <nav id="nav-links" aria-label="Main navigation">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact-me">Contact</a></li>
+            </ul>
         </nav>
     </header>
+
     <main>
+        <!-- About Section -->
         <section class="about" id="about">
-            <p>GET TO KNOW ME</p>
-            <h1>About Me</h1>
-            <p>I'm a aspiring JavaScript developer transitioning from 13 years in financial services administration. I'm
-                passionate about creating intuitive, user-friendly web applications that solve real business problems.
-            </p>
+            <p class="title-heading">GET TO KNOW ME</p>
+            <h1 class="heading-text">About Me</h1>
+            <p>I'm Gregory an aspiring JavaScript developer transitioning from 15 years in financial services administration.
+                I'm passionate about creating intuitive, user-friendly web applications that solve real business
+                problems.</p>
         </section>
+
+        <!-- Skills Section -->
         <section class="skills" id="skills">
+            <p class="title-heading">WHAT I DO</p>
             <div class="skill-container">
-                <p>WHAT I DO</p>
-                <div class="developement-skills">
+                <div class="development-skills">
+                    <h3>Development Skills</h3>
                     <ul>
                         <li>HTML, CSS, JavaScript</li>
                         <li>Node.js</li>
@@ -39,50 +50,61 @@
                     </ul>
                 </div>
                 <div class="tools">
+                    <h3>Tools & Concepts</h3>
                     <ul>
                         <li>Responsive Design</li>
-                        <li>Responsive Design</li>
+                        <li>Cross-browser Compatibility</li>
                     </ul>
                 </div>
             </div>
         </section>
+
+        <!-- Contact Section -->
         <section class="contact-me" id="contact-me">
+            <p class="title-heading">LET'S CONNECT</p>
+            <h2 class="heading-text">Get in Touch</h2>
+
             <div class="contact-form">
-                <p>LET'S CONNECT</p>
-                <h1>Get in Touch</h1>
                 <div class="personal-details">
-                    <div id="email-info">
-                        <p>Email</p>
-                        <p>ggwiese@gmail.com</p>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <a href="mailto:ggwiese@gmail.com">ggwiese@gmail.com</a>
                     </div>
-                    <div id="phone-details">
-                        <p>PHONE</p>
-                        <p>073 464 4578</p>
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <a href="tel:+27734644578">073 464 4578</a>
                     </div>
-                    <div id="location-info">
-                        <p>LOCATION</p>
-                        <p>South Africa, Cape Town</p>
+                    <div class="contact-item">
+                        <h3>Location</h3>
+                        <p>Cape Town, South Africa</p>
                     </div>
-                    <div id="social-feeds">
-                        <p>CONNECT</p>
-                        <p>Linkedin Github</p>
+                    <div class="contact-item">
+                        <h3>Connect</h3>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/gregory-claassen-89913658/" target="_blank"
+                                rel="noopener noreferrer">LinkedIn</a>
+                            <a href="https://github.com/Gaiatuven" target="_blank"
+                                rel="noopener noreferrer">GitHub</a>
+                        </div>
                     </div>
                 </div>
+
                 <div class="advertised-column">
                     <h2>Ready to collaborate?</h2>
                     <p>I'm currently available for freelance projects and would love to hear about your ideas. Let's
-                        create
-                        something beautiful together.</p>
-                    <div id="button-to-start-project">
-                        <button id="btn-submit">Start a Project</button>
-                    </div>
+                        create something beautiful together.</p>
+                    <button id="btn-submit" type="button">Start a Project</button>
                 </div>
             </div>
         </section>
     </main>
+
     <footer>
-        <p>&copy; 2026 Portfolio. All rights reserved.</p>
-    </footer>
+    <p>&copy; <span id="year"></span> Gregory Claassen. All rights reserved.</p>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</footer>
 </body>
 
 </html>
