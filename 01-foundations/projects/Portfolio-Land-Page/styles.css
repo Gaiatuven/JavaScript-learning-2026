@@ -4,30 +4,248 @@
     box-sizing: border-box;
 }
 
+:root {
+    --cream: #FFF8F0;
+    --sage: #9CAF88;
+    --terracotta: #D4745E;
+    --lavender: #B4A5D4;
+    --charcoal: #2C2C2C;
+    --soft-white: #FEFEFE;
+}
 
-/* Nav */
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--charcoal);
+    line-height: 1.6;
+}
+
+/* Navigation */
+#nav-links {
+    margin: 10px;
+}
 
 #nav-links ul {
     display: flex;
-    justify-content: right;
+    justify-content: flex-end;
+    gap: 10px;
     list-style: none;
 }
 
 #nav-links li a {
-    margin: 5px;
-    padding: 10px;
+    font-size: 20px;
+    padding: 20px;
+    text-decoration: none;
+    color: var(--charcoal);
+    transition: color 0.3s ease;
 }
 
+#nav-links li a:hover {
+    color: var(--sage);
+}
+
+#about p,
+.advertised-column p {
+    padding: 20px;
+}
+
+/* About Section */
 #about {
-
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 100px auto;
+    max-width: 800px;
+    padding: 0 20px;
 }
 
-#skills {
-
+/* Title Heading (used across sections) */
+.title-heading {
+    text-align: center;
+    color: var(--sage);
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 10px;
 }
 
-#contact-me {
-
+.heading-text {
+    text-align: center;
+    font-size: 42px;
+    margin: 10px;
+    padding: 20px;
+    color: var(--charcoal);
 }
 
-/* */
+p {
+    font-family: 'Crimson Text', serif;
+    padding: 20px;
+}
+
+/* Skills Section */
+.skills {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+.skill-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.development-skills,
+.tools {
+    background: var(--soft-white);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.development-skills h3,
+.tools h3 {
+    color: var(--sage);
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.development-skills ul,
+.tools ul {
+    list-style: none;
+}
+
+.development-skills li,
+.tools li {
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+    color: var(--charcoal);
+}
+
+.development-skills li:last-child,
+.tools li:last-child {
+    border-bottom: none;
+}
+
+/* Contact Section */
+.contact-me {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.personal-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    text-align: left;
+}
+
+.contact-item h3 {
+    color: var(--sage);
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.contact-item p {
+    padding: 0;
+    margin: 0;
+    color: var(--charcoal);
+}
+.contact-item a {
+    color: var(--charcoal);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+    color: var(--sage);
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.advertised-column {
+    background: var(--soft-white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.advertised-column h2 {
+    color: var(--charcoal);
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.advertised-column p {
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+#btn-submit {
+    background: var(--sage);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    align-self: flex-start;
+}
+
+#btn-submit:hover {
+    background: var(--terracotta);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: var(--soft-white);
+    margin-top: 80px;
+}
+
+footer p {
+    padding: 0;
+    color: var(--charcoal);
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .skill-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-form {
+        grid-template-columns: 1fr;
+    }
+    
+    .personal-details {
+        grid-template-columns: 1fr;
+    }
+}
